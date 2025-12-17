@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NSUPURE - Discover the science of pure water. Explore, learn, and experience water like never before." />
+  <title>NSUPURE - The Future of Pure Water</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Animated Water Background -->
+  <canvas id="waterCanvas"></canvas>
+  
+  <!-- Cursor Follower -->
+  <div class="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <div class="logo">
+        <img src="images/nsupure.svg" alt="NSUPURE Logo" />
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link">HOME</a></li>
+        <li><a href="#science" class="nav-link">SCIENCE</a></li>
+        <li><a href="#products" class="nav-link">PRODUCTS</a></li>
+        <li><a href="#learn" class="nav-link">LEARN</a></li>
+        <li><a href="#sustainability" class="nav-link">SUSTAINABILITY</a></li>
+        <li><a href="#contact" class="nav-link">CONTACT</a></li>
+      </ul>
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <span class="theme-icon">◐</span>
+      </button>
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">PURE BY NATURE</div>
+      <h1 class="hero-title">
+        <span class="hero-title-line" data-text="THE FUTURE">THE FUTURE</span>
+        <span class="hero-title-line" data-text="OF PURE">OF PURE</span>
+        <span class="hero-title-line hero-title-gradient" data-text="WATER">WATER</span>
+      </h1>
+      <p class="hero-subtitle">Where science meets purity. Discover the extraordinary journey of every drop.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-target="99.9">0</span><span class="stat-percent">%</span>
+          <span class="stat-label">PURE</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="7.4">0</span>
+          <span class="stat-label">pH BALANCED</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">MINERALS</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">
+          <span>EXPLORE PRODUCTS</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </a>
+        <a href="#science" class="btn btn-secondary">
+          <span>DISCOVER SCIENCE</span>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>SCROLL TO EXPLORE</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Water Molecule Showcase -->
+  <section class="molecule-section">
+    <div class="container">
+      <div class="molecule-content">
+        <div class="molecule-visual">
+          <div class="h2o-molecule">
+            <div class="atom oxygen">
+              <span>O</span>
+            </div>
+            <div class="atom hydrogen h1">
+              <span>H</span>
+            </div>
+            <div class="atom hydrogen h2">
+              <span>H</span>
+            </div>
+            <div class="bond bond1"></div>
+            <div class="bond bond2"></div>
+          </div>
+        </div>
+        <div class="molecule-info">
+          <h2 class="section-title">THE MOLECULE OF LIFE</h2>
+          <p class="lead">Water - H₂O - is the most extraordinary molecule in the universe. Two hydrogen atoms bonded to one oxygen atom create the foundation of all life on Earth.</p>
+          <div class="molecule-facts">
+            <div class="fact-card">
+              <div class="fact-icon">💧</div>
+              <h3>Polar Nature</h3>
+              <p>The unique 104.5° angle creates polarity, making water the universal solvent</p>
+            </div>
+            <div class="fact-card">
+              <div class="fact-icon">❄️</div>
+              <h3>Unique Density</h3>
+              <p>The only substance that's less dense when frozen, allowing life to survive winter</p>
+            </div>
+            <div class="fact-card">
+              <div class="fact-icon">🌡️</div>
+              <h3>High Heat Capacity</h3>
+              <p>Regulates Earth's temperature and moderates climate patterns</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Water Science Interactive -->
+  <section id="science" class="science-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">INTERACTIVE LEARNING</span>
+        <h2 class="section-title">THE SCIENCE OF PURITY</h2>
+        <p class="section-subtitle">Explore the advanced purification process that makes NSUPURE exceptional</p>
+      </div>
+      
+      <div class="purification-process">
+        <div class="process-nav">
+          <button class="process-btn active" data-step="1">
+            <span class="step-num">01</span>
+            <span class="step-name">SOURCE</span>
+          </button>
+          <button class="process-btn" data-step="2">
+            <span class="step-num">02</span>
+            <span class="step-name">FILTRATION</span>
+          </button>
+          <button class="process-btn" data-step="3">
+            <span class="step-num">03</span>
+            <span class="step-name">PURIFICATION</span>
+          </button>
+          <button class="process-btn" data-step="4">
+            <span class="step-num">04</span>
+            <span class="step-name">MINERALIZATION</span>
+          </button>
+          <button class="process-btn" data-step="5">
+            <span class="step-num">05</span>
+            <span class="step-name">QUALITY</span>
+          </button>
+        </div>
+        
+        <div class="process-content">
+          <div class="process-step active" data-step="1">
+            <div class="step-visual">
+              <div class="visual-icon">🏔️</div>
+            </div>
+            <div class="step-info">
+              <h3>Natural Spring Sources</h3>
+              <p>Our water journey begins at protected natural springs, where water has been naturally filtered through layers of rock for decades. These pristine sources are carefully selected for their mineral content and purity.</p>
+              <ul class="step-features">
+                <li>Protected watershed areas</li>
+                <li>Regular geological surveys</li>
+                <li>Natural underground filtration</li>
+                <li>Optimal mineral composition</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="process-step" data-step="2">
+            <div class="step-visual">
+              <div class="visual-icon">🌀</div>
+            </div>
+            <div class="step-info">
+              <h3>Multi-Stage Filtration</h3>
+              <p>Water passes through seven stages of advanced filtration, removing particles as small as 0.0001 microns while preserving beneficial minerals.</p>
+              <ul class="step-features">
+                <li>Ceramic pre-filtration</li>
+                <li>Activated carbon absorption</li>
+                <li>Ultrafiltration membranes</li>
+                <li>Reverse osmosis technology</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="process-step" data-step="3">
+            <div class="step-visual">
+              <div class="visual-icon">⚡</div>
+            </div>
+            <div class="step-info">
+              <h3>UV Purification</h3>
+              <p>Advanced UV-C light technology eliminates 99.99% of bacteria, viruses, and microorganisms without chemicals, ensuring absolute purity.</p>
+              <ul class="step-features">
+                <li>UV-C wavelength: 254nm</li>
+                <li>Chemical-free sterilization</li>
+                <li>Continuous monitoring</li>
+                <li>99.99% pathogen elimination</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="process-step" data-step="4">
+            <div class="step-visual">
+              <div class="visual-icon">💎</div>
+            </div>
+            <div class="step-info">
+              <h3>Mineral Enhancement</h3>
+              <p>Essential minerals are carefully reintroduced to create the perfect balance for taste and health benefits.</p>
+              <ul class="step-features">
+                <li>Calcium for bone health</li>
+                <li>Magnesium for muscle function</li>
+                <li>Potassium for heart health</li>
+                <li>Balanced electrolytes</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="process-step" data-step="5">
+            <div class="step-visual">
+              <div class="visual-icon">✓</div>
+            </div>
+            <div class="step-info">
+              <h3>Quality Assurance</h3>
+              <p>Every batch undergoes rigorous testing across 200+ parameters, exceeding international standards for drinking water.</p>
+              <ul class="step-features">
+                <li>Real-time quality monitoring</li>
+                <li>ISO 22000 certified</li>
+                <li>Third-party laboratory testing</li>
+                <li>Blockchain traceability</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Showcase -->
+  <section id="products" class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">OUR COLLECTION</span>
+        <h2 class="section-title">PURE PERFECTION</h2>
+        <p class="section-subtitle">Premium water solutions for every lifestyle</p>
+      </div>
+      
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="product-badge">BESTSELLER</div>
+          <div class="product-image">
+            <div class="product-glow"></div>
+            <div class="bottle bottle-classic"></div>
+          </div>
+          <div class="product-info">
+            <h3>NSUPURE Classic</h3>
+            <p>Perfect daily hydration with balanced minerals</p>
+            <div class="product-specs">
+              <span>500ml • pH 7.4</span>
+            </div>
+            <button class="btn btn-product">
+              <span>LEARN MORE</span>
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card featured">
+          <div class="product-badge">PREMIUM</div>
+          <div class="product-image">
+            <div class="product-glow"></div>
+            <div class="bottle bottle-premium"></div>
+          </div>
+          <div class="product-info">
+            <h3>NSUPURE Alkaline</h3>
+            <p>Enhanced with electrolytes for peak performance</p>
+            <div class="product-specs">
+              <span>750ml • pH 8.5</span>
+            </div>
+            <button class="btn btn-product">
+              <span>LEARN MORE</span>
+            </button>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-badge">ECO CHOICE</div>
+          <div class="product-image">
+            <div class="product-glow"></div>
+            <div class="bottle bottle-eco"></div>
+          </div>
+          <div class="product-info">
+            <h3>NSUPURE Sustainable</h3>
+            <p>100% recycled materials, zero carbon footprint</p>
+            <div class="product-specs">
+              <span>1L • pH 7.4</span>
+            </div>
+            <button class="btn btn-product">
+              <span>LEARN MORE</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Water Facts Interactive -->
+  <section id="learn" class="facts-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">KNOWLEDGE HUB</span>
+        <h2 class="section-title">WATER FACTS THAT WILL BLOW YOUR MIND</h2>
+      </div>
+      
+      <div class="facts-carousel">
+        <div class="fact-slide active">
+          <div class="fact-number">01</div>
+          <h3>The Human Body</h3>
+          <p class="fact-large">60%</p>
+          <p>of the human body is water. Your brain is 73% water, and your lungs are about 83% water.</p>
+        </div>
+        
+        <div class="fact-slide">
+          <div class="fact-number">02</div>
+          <h3>Earth's Water</h3>
+          <p class="fact-large">0.3%</p>
+          <p>Only 0.3% of Earth's water is accessible freshwater. The rest is saltwater or locked in ice.</p>
+        </div>
+        
+        <div class="fact-slide">
+          <div class="fact-number">03</div>
+          <h3>Ancient Water</h3>
+          <p class="fact-large">4.6B</p>
+          <p>The water you drink is 4.6 billion years old - it's been recycling since Earth's formation.</p>
+        </div>
+        
+        <div class="fact-slide">
+          <div class="fact-number">04</div>
+          <h3>Daily Needs</h3>
+          <p class="fact-large">2-3L</p>
+          <p>The average person needs 2-3 liters of water daily to maintain optimal health and hydration.</p>
+        </div>
+        
+        <div class="fact-slide">
+          <div class="fact-number">05</div>
+          <h3>Water Power</h3>
+          <p class="fact-large">100°C</p>
+          <p>Water's high boiling point makes it perfect for cooking and has shaped human civilization.</p>
+        </div>
+      </div>
+      
+      <div class="carousel-controls">
+        <button class="carousel-btn prev">‹</button>
+        <div class="carousel-dots"></div>
+        <button class="carousel-btn next">›</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hydration Calculator -->
+  <section class="calculator-section">
+    <div class="container">
+      <div class="calculator-wrapper">
+        <div class="calculator-info">
+          <h2>HYDRATION CALCULATOR</h2>
+          <p>Discover your personalized daily water needs based on your activity level and lifestyle.</p>
+        </div>
+        <div class="calculator">
+          <div class="calc-input-group">
+            <label>Your Weight (kg)</label>
+            <input type="number" id="weight" placeholder="70" min="30" max="200">
+          </div>
+          <div class="calc-input-group">
+            <label>Activity Level</label>
+            <select id="activity">
+              <option value="1.2">Sedentary</option>
+              <option value="1.5">Moderate</option>
+              <option value="1.8">Active</option>
+              <option value="2.0">Very Active</option>
+            </select>
+          </div>
+          <div class="calc-input-group">
+            <label>Climate</label>
+            <select id="climate">
+              <option value="1.0">Temperate</option>
+              <option value="1.2">Hot/Humid</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" onclick="calculateHydration()">CALCULATE</button>
+          <div id="calc-result" class="calc-result"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sustainability -->
+  <section id="sustainability" class="sustainability-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">OUR COMMITMENT</span>
+        <h2 class="section-title">PLANET-POSITIVE PRACTICES</h2>
+      </div>
+      
+      <div class="sustainability-grid">
+        <div class="sustain-card">
+          <div class="sustain-icon">♻️</div>
+          <h3>100% Recycled Packaging</h3>
+          <p>Every bottle is made from 100% recycled PET and is fully recyclable.</p>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 100%"></div>
+          </div>
+        </div>
+        
+        <div class="sustain-card">
+          <div class="sustain-icon">🌱</div>
+          <h3>Carbon Neutral Operations</h3>
+          <p>We offset 150% of our carbon emissions through verified reforestation projects.</p>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 100%"></div>
+          </div>
+        </div>
+        
+        <div class="sustain-card">
+          <div class="sustain-icon">🚰</div>
+          <h3>Water Conservation</h3>
+          <p>For every liter sold, we return two liters to natural watersheds.</p>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 100%"></div>
+          </div>
+        </div>
+        
+        <div class="sustain-card">
+          <div class="sustain-icon">🔋</div>
+          <h3>Renewable Energy</h3>
+          <p>100% of our facilities run on solar and wind power.</p>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width: 100%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-content">
+        <div class="contact-info">
+          <h2>GET IN TOUCH</h2>
+          <p>Have questions about our products or purification process? We'd love to hear from you.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <span>Juaben, Adumasa, Ashanti Region, Ghana</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📧</span>
+              <span>info@nsupure.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <span>+233 248837001</span>
+            </div>
+          </div>
+        </div>
+        
+        <form class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Subject" required>
+          </div>
+          <div class="form-group">
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <span>SEND MESSAGE</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="images/nsupure.svg" alt="NSUPURE Logo" class="footer-logo" />
+          <p>The future of pure water</p>
+        </div>
+        
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>Products</h4>
+            <ul>
+              <li><a href="#products">Classic</a></li>
+              <li><a href="#products">Alkaline</a></li>
+              <li><a href="#products">Sustainable</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-column">
+            <h4>Learn</h4>
+            <ul>
+              <li><a href="#science">Science</a></li>
+              <li><a href="#learn">Water Facts</a></li>
+              <li><a href="#sustainability">Sustainability</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-column">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 NSUPURE. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
